@@ -11,76 +11,112 @@
 - 🌱 Currently learning **Spring Boot, APIs & Advanced Java**
 - 💡 Interested in creating innovative software solutions
 - 📚 Improving **DSA and Problem Solving Skills**
--
-## 🛠️ Tech Stack  
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages  
-☕ Java &nbsp;&nbsp; | &nbsp;&nbsp; C++ &nbsp;&nbsp; | &nbsp;&nbsp; JavaScript  
+### 💻 Programming Languages
 
-### Frontend  
-🌐 HTML5 &nbsp;&nbsp; CSS3 &nbsp;&nbsp; JavaScript  
+`Java` &nbsp; `C` &nbsp; `C++` &nbsp; `Python (Basic)`
 
-### Backend & Database  
-⚙️ Node.js &nbsp;&nbsp; JDBC &nbsp;&nbsp; MySQL  
+### 🌐 Frontend Development
 
+`HTML5` &nbsp; `CSS3`
+
+### 🗄️ Database Technologies
+
+`MySQL` &nbsp; `SQL` &nbsp; `JDBC Database Connectivity`
+
+### ☁️ Cloud & Deployment
+
+`AWS EC2` &nbsp; 
+
+### 🌱 Currently Learning
+
+`Backend Development` &nbsp; `REST APIs` &nbsp; `Spring Boot`
+
+</div>
 ### Tools & Platforms  
-Git | GitHub | VS Code | AWS | MySQL Workbench
+Git | GitHub | VS Code | MySQL Workbench | textpad | turboo c/c++
 
 </div>
 
 ---
 
-# 🚀 Featured Projects  
+# 🚀 Featured Projects
 
-## 🖥️ Java Virtual OS  
+### 🖥️ Java Virtual OS
+A desktop-based Virtual Operating System simulation with multiple built-in applications.
 
-A desktop-based Virtual Operating System simulation built using Java.
-
-✨ Features:
-- Desktop GUI Environment
-- File Manager
-- Calculator
+**Key Features:**
+- Interactive Desktop GUI
+- Start Menu & Taskbar
 - Notes Application
+- Calculator
+- File Manager
 - Music Player
-- Browser Access
-- Mood-Based Personalization
+- Browser Integration
+- Screenshot Capture
+- Mood-Based Themes
 
-**Tech Used:** Java | Swing | AWT | File Handling
+**Tech Stack:** Java | Swing | AWT | OOP | File Handling
 
+### 📚 CourseHub - Online Course Management System
 
----
+A full-stack online learning platform for course management.
 
-## 📚 CourseHub - Online Course Management System  
-
-A full-stack online learning platform for managing courses and enrollments.
-
-✨ Features:
+**Key Features:**
 - Student Dashboard
-- Admin Panel
-- Course Management
-- User Authentication
-- Enrollment System
+- Admin Dashboard
+- Course Categories
+- Course Enrollment
+- Authentication System
+- Database Integration
+- AWS Deployment
 
-**Tech Used:**  
-HTML | CSS | JavaScript | Node.js | MySQL | AWS
+**Tech Stack:** HTML | CSS | JavaScript | Node.js | Express.js | MySQL | AWS
 
+### 👨‍💼 Employee Management System
 
----
+A desktop application for managing employee records efficiently.
 
-## 📊 GitHub Analytics  
+**Key Features:**
+- Add Employee Records
+- Update Employee Details
+- Delete Employee Information
+- Display Employee List
+- Interactive GUI Interface
 
-<p align="center">
+**Tech Stack:** Java | AWT | OOP | Collections
 
-<img src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&theme=tokyonight"/>
+### 🏦 Banking Management System
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&theme=tokyonight"/>
+A console-based banking application that manages customer banking operations.
 
-</p>
+**Key Features:**
+- Account Creation
+- Deposit System
+- Withdrawal System
+- Balance Inquiry
+- Transaction History Management
+- Data Storage using Files
 
+**Tech Stack:** C++ | OOP | File Handling
 
----
+### 🎓 University Result Management System
+
+A Java-based result processing system for managing student academic performance.
+
+**Key Features:**
+- Student Record Management
+- Percentage Calculation
+- CGPA Generation
+- Grade Allocation
+- Merit List Generation
+- Topper Identification
+
+**Tech Stack:** Java | OOP | Collections | Stream API
 
 ## 🌱 Currently Learning  
 
@@ -93,8 +129,6 @@ HTML | CSS | JavaScript | Node.js | MySQL | AWS
 💼 LinkedIn:  https://linkedin.com/in/simran-gupta-7931b9384
 📧 Email: simrangupta0486@gmail.com 
 
-
----
 
 <div align="center">
 
