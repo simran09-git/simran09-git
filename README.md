@@ -1,152 +1,181 @@
-# Hi 👋, I'm Simran Gupta  
+<p align="center">
 
-### 💻 Java Developer | Backend Development Enthusiast | BSc IT Student  
+<img src="https://readme-typing-svg.herokuapp.com?size=28&center=true&vCenter=true&width=800&lines=Hi+👋,+I'm+Simran+Gupta;Java+Developer;Backend+Development+Enthusiast;BSc+IT+Student">
 
-🚀 Passionate about building real-world applications and solving problems through technology.
+</p>
 
-## About Me  
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=simran09-git&label=Profile%20Views&style=flat">
+
+</p>
+
+
+---
+
+# 👩‍💻 About Me
 
 - 🎓 Pursuing **BSc Information Technology**
-- ☕ Passionate about **Java & Backend Development**
-- 🌱 Currently learning **Spring Boot, APIs & Advanced Java**
-- 💡 Interested in creating innovative software solutions
-- 📚 Improving **DSA and Problem Solving Skills**
+- ☕ Passionate about **Java Development & Backend Technologies**
+- 💻 Building real-world software applications
+- 🧠 Improving **Data Structures & Algorithms**
+- 🗄️ Interested in Database Management Systems
 
-## 🛠️ Tech Stack
 
-<div align="center">
+---
+
+
+# 🛠️ Tech Stack
+
 
 ### 💻 Programming Languages
 
 `Java` &nbsp; `C` &nbsp; `C++` &nbsp; `Python (Basic)`
 
-### 🌐 Frontend Development
-
-`HTML5` &nbsp; `CSS3`
-
-### 🗄️ Database Technologies
-
-`MySQL` &nbsp; `SQL` &nbsp; `JDBC Database Connectivity`
-
-### ☁️ Cloud & Deployment
-
-`AWS EC2` &nbsp; 
-
-### 🌱 Currently Learning
-
-`Backend Development` &nbsp; `REST APIs` &nbsp; `Spring Boot`
-
-</div>
-### Tools & Platforms  
-Git | GitHub | VS Code | MySQL Workbench | textpad | turboo c/c++
-
-</div>
 
 ---
 
+### ☕ Java Technologies
+
+`Core Java`
+
+`Object-Oriented Programming (OOP)`
+
+`Data Structures & Algorithms`
+
+`Swing` &nbsp; `AWT`
+
+`JDBC`
+
+`Collections Framework`
+
+
+---
+
+### 🌐 Frontend Development
+
+`HTML5`
+
+`CSS3`
+
+
+---
+
+### 🗄️ Database Technologies
+
+`MySQL`
+
+`SQL`
+
+`JDBC Database Connectivity`
+
+
+---
+
+### ☁️ Cloud & Deployment
+
+`AWS EC2`
+
+---
+
+### 🛠️ Tools & Platforms
+
+`Git`
+`GitHub`
+`VS Code`
+`MySQL Workbench`
+`TextPad`
+`Turbo C++`
+`Command Line`
+
+### 🌱 Currently Learning
+
+`Advanced Java`
+
+`Spring Boot`
+
+`REST API Development`
+
 # 🚀 Featured Projects
 
-### 🖥️ Java Virtual OS
-A desktop-based Virtual Operating System simulation with multiple built-in applications.
+## 🖥️ Java Virtual OS
 
-**Key Features:**
-- Interactive Desktop GUI
-- Start Menu & Taskbar
-- Notes Application
-- Calculator
-- File Manager
-- Music Player
-- Browser Integration
-- Screenshot Capture
-- Mood-Based Themes
+A desktop-based Virtual Operating System simulation developed using Java.
+### Features
+✔ Virtual Desktop Interface  
+✔ Start Menu & Taskbar  
+✔ Notes Application  
+✔ Calculator  
+✔ File Manager  
+✔ Music Player  
+✔ Browser Access  
+✔ Screenshot Capture  
+✔ Mood-Based Customization  
+**Tech Stack:**  
+Java | Swing | AWT | OOP | File Handling
 
-**Tech Stack:** Java | Swing | AWT | OOP | File Handling
+## 📚 CourseHub - Online Course Management System
+A full-stack course management platform.
+### Features
+✔ Student Dashboard  
+✔ Admin Panel  
+✔ Course Management  
+✔ User Authentication  
+✔ Enrollment System  
+✔ MySQL Database Integration  
+✔ AWS Deployment  
+**Tech Stack:**  
+HTML | CSS | JavaScript | Node.js | MySQL | AWS
 
-### 📚 CourseHub - Online Course Management System
 
-A full-stack online learning platform for course management.
+## 👨‍💼 Employee Management System
+Java based employee record management application.
+### Features
+✔ Add Employee Records  
+✔ Update Employee Details  
+✔ Delete Employee Data  
+✔ Display Employee Information  
+✔ GUI Based Interface  
+**Tech Stack:**  
+Java | AWT | OOP | Collections
 
-**Key Features:**
-- Student Dashboard
-- Admin Dashboard
-- Course Categories
-- Course Enrollment
-- Authentication System
-- Database Integration
-- AWS Deployment
+## 🏦 Banking Management System
+Banking application developed using C++.
+### Features
+✔ Account Creation  
+✔ Deposit Management  
+✔ Withdrawal System  
+✔ Balance Checking  
+✔ Transaction History  
+✔ File Storage System  
+**Tech Stack:**  
+C++ | OOP | File Handling
 
-**Tech Stack:** HTML | CSS | JavaScript | Node.js | Express.js | MySQL | AWS
+## 🎓 University Result Management System
+Student result processing system using Java.
+### Features
+✔ Student Record Management  
+✔ Percentage Calculation  
+✔ CGPA Generation  
+✔ Grade System  
+✔ Merit List Generation  
+✔ Topper Identification  
+**Tech Stack:**  
+Java | OOP | Collections | Stream API
 
-### 👨‍💼 Employee Management System
 
-A desktop application for managing employee records efficiently.
+# 🤝 Connect With Me
+💼 LinkedIn  
+https://linkedin.com/in/simran-gupta-7931b9384
 
-**Key Features:**
-- Add Employee Records
-- Update Employee Details
-- Delete Employee Information
-- Display Employee List
-- Interactive GUI Interface
-
-**Tech Stack:** Java | AWT | OOP | Collections
-
-### 🏦 Banking Management System
-
-A console-based banking application that manages customer banking operations.
-
-**Key Features:**
-- Account Creation
-- Deposit System
-- Withdrawal System
-- Balance Inquiry
-- Transaction History Management
-- Data Storage using Files
-
-**Tech Stack:** C++ | OOP | File Handling
-
-### 🎓 University Result Management System
-
-A Java-based result processing system for managing student academic performance.
-
-**Key Features:**
-- Student Record Management
-- Percentage Calculation
-- CGPA Generation
-- Grade Allocation
-- Merit List Generation
-- Topper Identification
-
-**Tech Stack:** Java | OOP | Collections | Stream API
-
-## 🌱 Currently Learning  
-
-- Spring Boot Framework
-- REST API Development
-- Database Optimization
-
-## 🤝 Connect With Me  
-
-💼 LinkedIn:  https://linkedin.com/in/simran-gupta-7931b9384
-📧 Email: simrangupta0486@gmail.com 
-
+📧 Email  
+simrangupta0486@gmail.com
 
 <div align="center">
+
+### 💡 Code. Learn. Build. Improve.
 
 ### ⭐ Keep Learning | Keep Building | Keep Growing 🚀
 
 </div>
-
-<!--
-**simran09-git/simran09-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
