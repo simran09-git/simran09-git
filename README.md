@@ -1,67 +1,165 @@
 <div align="center">
 
-# Simran Gupta
+# SIMRAN GUPTA
 
-**Java Developer | Backend Development Enthusiast**
+### Java Developer | Backend Development Enthusiast
 
-Building practical applications. Learning, improving and growing as a developer.
+*Turning ideas into practical applications.*
 
-[GitHub](https://github.com/simran09-git) · [LinkedIn](https://linkedin.com/in/simran-gupta-7931b9384) · [Email](mailto:simrangupta0486@gmail.com)
+<br/>
+
+<a href="https://github.com/simran09-git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/simran-gupta-7931b9384">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:simrangupta0486@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-### About
+## About Me
 
-I'm a BSc IT student passionate about software development, Java programming and backend technologies.
+I'm a BSc IT student with an interest in **Java development, backend engineering, and database-driven applications**.
 
-- Interested in backend development and problem-solving.
-- Working with Java, databases and web technologies.
-- Currently learning Spring Boot and MERN Stack.
-- Team Member – Smart India Hackathon 2026.
+I enjoy developing projects that solve practical problems and continuously improving my technical skills.
 
----
-
-### Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,cpp,python,html,css,nodejs,express,mysql,mongodb,postgres,spring,git,github,idea,vscode&perline=8" />
-</p>
+- Currently exploring **Spring Boot & MERN Stack**
+- Interested in backend development and software engineering
+- SIH 2026 — Team Member
+- Semester V SGPA — **9.27**
 
 ---
 
-### Featured Projects
+## Technologies
 
-| Project | Description | Technology |
-|---|---|---|
-| **SamadhanPoint** | Smart civic grievance management platform | Java, Spring Boot, PostgreSQL |
-| **JavaChat** | Real-time desktop messaging application | Java, JavaFX, MySQL, TCP, SSL/TLS |
-| **ScamShieldWeb** | Web-based scam detection and risk analysis | Java, JSP, Servlets, MySQL |
-| **Hospital Management System** | Hospital and patient management application | Node.js, Express, MongoDB |
-| **CourseHub** | Online course management platform | Node.js, Express, MySQL |
-| **Java Virtual OS** | Virtual operating system with desktop GUI | Java, Swing, AWT |
+<div align="center">
 
-**Other Projects:** Employee Management System · Banking Management System · University Result Management System
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,cpp,python" />
+
+<br/><br/>
+
+**WEB & BACKEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express,spring" />
+
+<br/><br/>
+
+**DATABASES**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+
+<br/><br/>
+
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,aws" />
+
+</div>
 
 ---
 
-### Education & Achievement
+## Selected Projects
 
-**Bachelor of Science in Information Technology**  
-Semester V SGPA: **9.27**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Team Member – **Smart India Hackathon 2026**
+### SamadhanPoint
+**Smart Civic Grievance Platform**
+
+A platform for submitting, managing and tracking civic complaints through departmental workflows.
+
+`Java` `Spring Boot` `PostgreSQL`
+
+[Repository ↗](https://github.com/simran09-git/SamadhanPoint)
+
+</td>
+<td width="50%" valign="top">
+
+### ScamShieldWeb
+**Scam Detection & Risk Analysis**
+
+A web application for analysing URLs, emails, job offers and companies with explainable risk assessments.
+
+`Java` `JSP` `Servlets` `MySQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### JavaChat
+**Real-Time Desktop Chat Application**
+
+A client-server messaging application with secure communication, private chats and online presence.
+
+`Java` `JavaFX` `TCP` `SSL/TLS` `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+### Hospital Management System
+**Hospital Operations Platform**
+
+A role-based application for patient records, doctors, appointments, prescriptions and billing.
+
+`Node.js` `Express` `MongoDB`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CourseHub
+**Online Course Management Platform**
+
+A web application for managing online courses and learning-related activities.
+
+`Node.js` `Express` `MySQL` `AWS`
+
+</td>
+<td width="50%" valign="top">
+
+### Java Virtual OS
+**Desktop Operating System Simulation**
+
+A graphical Java project exploring operating-system concepts.
+
+`Java` `Swing` `AWT`
+
+</td>
+</tr>
+</table>
+
+**More projects:** Employee Management System · Banking Management System · University Result Management System
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### Let's Connect
+### LET'S CONNECT
 
-Open to learning, collaboration and software development opportunities.
+**Always learning. Always building.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/simran09-git)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/simran-gupta-7931b9384)
+[GitHub](https://github.com/simran09-git) · [LinkedIn](https://linkedin.com/in/simran-gupta-7931b9384)
 
 </div>
