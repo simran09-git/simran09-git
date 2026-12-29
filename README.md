@@ -1,22 +1,22 @@
 <div align="center">
 
-# SIMRAN GUPTA
+# Hi there, I'm Simran Gupta 👋
 
-### BSc IT Student | Aspiring Software Developer
+### Java Developer | Backend Development Enthusiast | BSc IT Student
 
-Java Development • Backend Engineering • Software Development
+I enjoy building practical software applications, exploring backend technologies, and solving real-world problems through code.
 
-<p>
+<br/>
+
 <a href="https://github.com/simran09-git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-simran09--git-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="https://linkedin.com/in/simran-gupta-7931b9384">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="mailto:simrangupta0486@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-</p>
 
 </div>
 
@@ -24,207 +24,214 @@ Java Development • Backend Engineering • Software Development
 
 ## 👩‍💻 About Me
 
-Hi, I'm Simran Gupta, a BSc Information Technology student interested in software development, particularly Java programming and backend engineering.
-
-- 🎓 BSc Information Technology Student
-- 📊 **9.27 SGPA – Semester V**
-- 🏆 **SIH 2026 – Team Member**
-- ☕ Interested in Java and Backend Development
-- 🌱 Currently learning Spring Boot and MERN Stack
-- 💡 Enjoy developing practical applications and exploring new technologies
-
----
-
-## 🎓 Education & Achievements
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<h2>9.27</h2>
-<b>SGPA</b>
-<br/>Semester V
-</td>
-<td align="center" width="50%">
-<h2>SIH 2026</h2>
-<b>Team Member</b>
-<br/>Smart India Hackathon
-</td>
-</tr>
-</table>
-
-</div>
+- 🎓 Pursuing **BSc in Information Technology**.
+- 💻 Interested in **Java Development and Backend Engineering**.
+- 🚀 Building projects involving web applications, databases, and desktop software.
+- 🌱 Currently learning **Spring Boot and MERN Stack**.
+- 🏆 Team Member – **Smart India Hackathon (SIH) 2026**.
+- 📚 Semester V SGPA: **9.27**.
+- 🎯 Goal: To become a skilled backend developer and build reliable, scalable applications.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,python,c"/>
-</p>
-
-### ⚙️ Backend Development
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,python" />
 </p>
 
-### 🌐 Web Technologies
+### Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css"/>
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" />
 </p>
 
-### 🗄️ Databases
+### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 </p>
 
-### 🔧 Tools & Platforms
+### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws,postman"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,aws" />
 </p>
 
----
-
-## 📚 Currently Learning
+### Currently Exploring
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,js,react,nodejs,express,mongodb"/>
+<img src="https://skillicons.dev/icons?i=spring,react,javascript" />
 </p>
-
-`Spring Boot` · `JavaScript Fundamentals` · `MERN Stack` · `REST APIs` · `Database Design`
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. SamadhanPoint
+### 1. SamadhanPoint
 **Smart Civic Grievance Management System**
 
-A civic grievance management platform designed to improve complaint registration, tracking and communication between citizens and municipal authorities.
+A civic grievance platform designed to help citizens submit complaints and track their resolution through a structured departmental workflow.
 
-`Java` `Spring Boot` `PostgreSQL`
+**Key Features**
+- Role-based access for Citizens, Admins, Department Heads, Workers, and Auditors.
+- Complaint registration, assignment, and tracking.
+- Department, category, and ward management.
+- SLA-based complaint prioritization.
+- AI-assisted complaint processing.
+- Multimedia evidence and voice-based complaint support.
 
-- Role-Based Access Control
-- Department & Category Management
-- Ward Management
-- SLA Configuration
-- Complaint Management
+**Technologies:** Java · Spring Boot · PostgreSQL
 
----
-
-### 02. Hospital Management System
-**Hospital Administration Application**
-
-A software application developed to manage hospital-related operations and organise healthcare administration.
-
-`Java` · `Database Management`
+🔗 [View Repository](https://github.com/simran09-git/SamadhanPoint)
 
 ---
 
-### 03. CourseHub
+### 2. JavaChat
+**Real-Time Desktop Chat Application**
+
+A Java-based desktop messaging application that supports user authentication, private communication, and real-time online presence.
+
+**Key Features**
+- User registration and secure login.
+- Private messaging and chat history.
+- Online/offline status and last-seen information.
+- File sharing and chat management.
+- Password hashing using BCrypt.
+- Secure communication using SSL/TLS.
+- Multithreaded client-server architecture.
+
+**Technologies:** Java · JavaFX · TCP Sockets · UDP · SSL/TLS · MySQL · JDBC
+
+---
+
+### 3. ScamShieldWeb
+**Advanced Java Scam Detection System**
+
+A web application that analyses URLs, emails, job offers, and companies to identify potential scam risks and provide understandable risk assessments.
+
+**Key Features**
+- URL scanning and email analysis.
+- Job offer scanning and company verification.
+- Explainable risk factors and risk scores.
+- Scam DNA fingerprint.
+- Social engineering and manipulation score.
+- Attack chain visualization.
+- What-if risk simulation.
+- Scam categories and safety recommendations.
+- Scan history, Scam Radar, and downloadable reports.
+
+**Technologies:** Java 25 · Jakarta Servlets · JSP · JDBC · MySQL · Maven · Apache Tomcat
+
+---
+
+### 4. Hospital Management System
+**Hospital Operations and Patient Management Platform**
+
+A web-based hospital management application with separate interfaces and workflows for administrators, doctors, and patients.
+
+**Key Features**
+- Patient registration and management.
+- Doctor and department management.
+- Appointment booking and scheduling.
+- Prescription management.
+- Medical records and patient history.
+- Billing and report management.
+- Notifications and role-based access.
+- Secure authentication.
+
+**Technologies:** HTML · CSS · JavaScript · Node.js · Express.js · MongoDB · JWT · Multer
+
+---
+
+### 5. CourseHub
 **Online Course Management Platform**
 
-A full-stack web application for organising courses and managing student learning activities.
+A web-based course management application designed to organize learning content and provide an online learning experience.
 
-`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MySQL` `AWS`
-
-- Student Dashboard
-- Admin Panel
-- Course Management
-- Database Integration
-- Backend APIs
+**Technologies:** HTML · CSS · JavaScript · Node.js · Express.js · MySQL · AWS EC2
 
 ---
 
-### 04. Fraud Detection System
-**Fraud Detection Application**
+### 6. Java Virtual OS
+**Virtual Operating System – Desktop GUI**
 
-A project focused on identifying potentially fraudulent activities through a software-based detection approach.
+A Java desktop application developed to explore operating-system concepts through a graphical interface.
 
-[View Project](https://github.com/simran09-git?tab=repositories)
-
----
-
-### 05. Java Chat Application
-**Real-Time Chat Application**
-
-A Java-based messaging application developed to explore communication between users and networking concepts.
-
-`Java` `Networking`
+**Technologies:** Java · Swing · AWT
 
 ---
 
-### 06. Java Virtual OS
-**Desktop-Based Virtual Operating System**
+### 7. Employee Management System
 
-A Java GUI application simulating an operating-system-style desktop environment.
+A Java-based application focused on managing employee-related information and practicing object-oriented programming concepts.
 
-`Java` `Swing` `AWT` `OOP`
-
-- Virtual Desktop
-- Start Menu & Taskbar
-- Calculator
-- Notes Application
-- File Manager
-- Music Player
+**Technology:** Java
 
 ---
 
-## 💻 Other Projects
+### 8. Banking Management System
 
-| Project | Technology |
-|---|---|
-| Employee Management System | Java |
-| Banking Management System | C++ |
-| University Result Management System | Java |
+A banking application developed to practice programming logic and object-oriented concepts through common banking operations.
 
-<p>
-<a href="https://github.com/simran09-git?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+**Technology:** C++
 
 ---
 
-## 📈 GitHub Statistics
+### 9. University Result Management System
+
+A project focused on managing student result-related information and academic records.
+
+**Technology:** Java
+
+---
+
+## 🏆 Achievements & Activities
+
+- Team Member – **Smart India Hackathon 2026**.
+- Built academic and practical software development projects.
+- Semester V SGPA: **9.27**.
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&hide_border=true&theme=transparent"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&hide_border=true&theme=transparent"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=simran09-git&hide_border=true&theme=transparent"/>
+<img src="https://streak-stats.demolab.com?user=simran09-git&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎨 Beyond Coding
+## 🌱 Currently Learning
 
-Painting · Cooking · Exploring New Technologies
+- Spring Boot and REST API Development
+- Backend Architecture and Database Management
+- MERN Stack Development
+- Data Structures and Algorithms
+- Secure and Scalable Application Development
 
 ---
 
+## 🤝 Let's Connect
+
+I'm interested in learning, collaborating on projects, and exploring opportunities in software development.
+
 <div align="center">
 
-## Let's Connect
+**"Learning continuously. Building consistently. Growing with every project."**
 
-<p>
-<a href="https://github.com/simran09-git">GitHub</a> •
-<a href="https://linkedin.com/in/simran-gupta-7931b9384">LinkedIn</a> •
-<a href="mailto:simrangupta0486@gmail.com">Email</a>
-</p>
-
-**Learning • Building • Growing**
+<a href="https://github.com/simran09-git">
+  <img src="https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
