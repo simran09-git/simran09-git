@@ -1,181 +1,275 @@
-<p align="center">
+<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?size=28&center=true&vCenter=true&width=800&lines=Hi+👋,+I'm+Simran+Gupta;Java+Developer;Backend+Development+Enthusiast;BSc+IT+Student">
+# SIMRAN GUPTA
 
+### Software Developer | Java & Backend Development | Full-Stack Development
+
+Building practical software solutions through programming, problem-solving and continuous learning.
+
+<br/>
+
+<a href="https://github.com/simran09-git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/simran-gupta-7931b9384">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:simrangupta0486@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## About Me
+
+I'm Simran Gupta, a BSc Information Technology student interested in software development, backend engineering and full-stack application development.
+
+I enjoy working on projects that solve practical problems, exploring different technologies and understanding how applications work beyond their user interface.
+
+- Pursuing a Bachelor's degree in Information Technology.
+- Maintained a **9.27 CGPA across my last five semesters**.
+- Member of a team participating in **Smart India Hackathon (SIH) 2026**.
+- Interested in Java, backend development, database management and REST APIs.
+- Currently learning **Spring Boot and the MERN Stack**.
+- Have worked on academic and independent projects involving web development, databases and application development.
+
+My current focus is on strengthening my backend development skills and building applications with proper architecture, database design and maintainable code.
+
+---
+
+## Recognition & Academic Highlights
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 9.27 / 10
+
+**CGPA**
+
+Across the last five semesters
+
+</td>
+<td align="center" width="50%">
+
+### SIH 2026
+
+**Team Member**
+
+Smart India Hackathon
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,cpp,python" />
 </p>
 
+### Backend Development
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=simran09-git&label=Profile%20Views&style=flat">
-
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
 </p>
 
+Java | Spring Boot | Node.js | Express.js | JDBC | REST APIs
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
+
+HTML5 | CSS3 | JavaScript | React.js
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
+
+MySQL | PostgreSQL | MongoDB
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws,postman" />
+</p>
+
+Git | GitHub | VS Code | IntelliJ IDEA | AWS EC2 | Postman
 
 ---
 
-# 👩‍💻 About Me
+## Featured Projects
 
-- 🎓 Pursuing **BSc Information Technology**
-- ☕ Passionate about **Java Development & Backend Technologies**
-- 💻 Building real-world software applications
-- 🧠 Improving **Data Structures & Algorithms**
-- 🗄️ Interested in Database Management Systems
+Projects that represent my work across backend development, full-stack applications and practical problem-solving.
 
+### 01. SamadhanPoint
 
----
+**Smart Civic Grievance Management System**
 
+A civic technology project designed to make public grievance registration and management more organised, transparent and accessible.
 
-# 🛠️ Tech Stack
+The system focuses on connecting citizens with the appropriate municipal departments through a structured complaint management process.
 
+**Key Areas:**
+- Role-based user management.
+- Department and category management.
+- Ward management.
+- Priority-based SLA configuration.
+- PostgreSQL database design.
+- Backend application development.
 
-### 💻 Programming Languages
+**Technology:** Java | Spring Boot | PostgreSQL
 
-`Java` &nbsp; `C` &nbsp; `C++` &nbsp; `Python (Basic)`
-
-
----
-
-### ☕ Java Technologies
-
-`Core Java`
-
-`Object-Oriented Programming (OOP)`
-
-`Data Structures & Algorithms`
-
-`Swing` &nbsp; `AWT`
-
-`JDBC`
-
-`Collections Framework`
-
+[View Repository](https://github.com/simran09-git/SamadhanPoint)
 
 ---
 
-### 🌐 Frontend Development
+### 02. CourseHub
 
-`HTML5`
+**Online Learning Management Platform**
 
-`CSS3`
+A full-stack web application designed to organise course management and provide a structured learning platform.
 
+**Key Areas:**
+- Student and administrator interfaces.
+- Course management.
+- User authentication.
+- Database integration.
+- Backend API development.
+- AWS EC2 deployment.
 
----
+**Technology:** HTML | CSS | JavaScript | Node.js | Express.js | MySQL | AWS
 
-### 🗄️ Database Technologies
-
-`MySQL`
-
-`SQL`
-
-`JDBC Database Connectivity`
-
-
----
-
-### ☁️ Cloud & Deployment
-
-`AWS EC2`
+[Explore My Repositories](https://github.com/simran09-git?tab=repositories)
 
 ---
 
-### 🛠️ Tools & Platforms
+### 03. MediPath AI
 
-`Git`
-`GitHub`
-`VS Code`
-`MySQL Workbench`
-`TextPad`
-`Turbo C++`
-`Command Line`
+**AI-Assisted Hospital Navigation System**
 
-### 🌱 Currently Learning
+A healthcare technology project focused on helping patients and visitors navigate hospital environments using QR-based location identification and digital assistance.
 
-`Advanced Java`
+**Planned and developing areas:**
+- QR-based hospital location scanning.
+- Department and room navigation.
+- Hospital floor maps.
+- Multilingual assistance.
+- AI-powered navigation support.
 
-`Spring Boot`
+**Technology:** React.js | JavaScript | Node.js | AI Integration
 
-`REST API Development`
+Project under development.
 
-# 🚀 Featured Projects
+---
 
-## 🖥️ Java Virtual OS
+### 04. FoodGuard
 
-A desktop-based Virtual Operating System simulation developed using Java.
-### Features
-✔ Virtual Desktop Interface  
-✔ Start Menu & Taskbar  
-✔ Notes Application  
-✔ Calculator  
-✔ File Manager  
-✔ Music Player  
-✔ Browser Access  
-✔ Screenshot Capture  
-✔ Mood-Based Customization  
-**Tech Stack:**  
-Java | Swing | AWT | OOP | File Handling
+**AI-Based Packaged Food Intelligence**
 
-## 📚 CourseHub - Online Course Management System
-A full-stack course management platform.
-### Features
-✔ Student Dashboard  
-✔ Admin Panel  
-✔ Course Management  
-✔ User Authentication  
-✔ Enrollment System  
-✔ MySQL Database Integration  
-✔ AWS Deployment  
-**Tech Stack:**  
-HTML | CSS | JavaScript | Node.js | MySQL | AWS
+A project focused on making packaged food information easier to understand through scanning and intelligent food analysis.
 
+**Project areas:**
+- Packaged food scanning.
+- Nutritional information.
+- Expiry-related information.
+- Food insights and suggestions.
+- Multilingual user experience.
 
-## 👨‍💼 Employee Management System
-Java based employee record management application.
-### Features
-✔ Add Employee Records  
-✔ Update Employee Details  
-✔ Delete Employee Data  
-✔ Display Employee Information  
-✔ GUI Based Interface  
-**Tech Stack:**  
-Java | AWT | OOP | Collections
+**Technology:** React.js | JavaScript | Node.js
 
-## 🏦 Banking Management System
-Banking application developed using C++.
-### Features
-✔ Account Creation  
-✔ Deposit Management  
-✔ Withdrawal System  
-✔ Balance Checking  
-✔ Transaction History  
-✔ File Storage System  
-**Tech Stack:**  
-C++ | OOP | File Handling
+Project under development.
 
-## 🎓 University Result Management System
-Student result processing system using Java.
-### Features
-✔ Student Record Management  
-✔ Percentage Calculation  
-✔ CGPA Generation  
-✔ Grade System  
-✔ Merit List Generation  
-✔ Topper Identification  
-**Tech Stack:**  
-Java | OOP | Collections | Stream API
+---
 
+### 05. Java Virtual OS
 
-# 🤝 Connect With Me
-💼 LinkedIn  
-https://linkedin.com/in/simran-gupta-7931b9384
+**Desktop-Based Virtual Operating System**
 
-📧 Email  
-simrangupta0486@gmail.com
+A Java Swing and AWT-based desktop application that simulates an operating-system-style graphical environment.
+
+**Features:**
+- Virtual desktop interface.
+- Start menu and taskbar.
+- Notes application.
+- Calculator.
+- File manager.
+- Music player.
+- Browser access.
+- Screenshot capture.
+
+**Technology:** Java | Swing | AWT | OOP | File Handling
+
+[Explore My Repositories](https://github.com/simran09-git?tab=repositories)
+
+---
+
+## Other Projects
+
+Along with my featured work, I have explored different programming concepts through:
+
+- **Employee Management System** — Java-based employee record management.
+- **Banking Management System** — C++ application using OOP and file handling.
+- **University Result Management System** — Java-based student result processing.
+
+[View All Repositories →](https://github.com/simran09-git?tab=repositories)
+
+---
+
+## Currently Learning
+
+| Technology | Learning Focus |
+|---|---|
+| Spring Boot | REST APIs, Spring MVC, Dependency Injection |
+| MERN Stack | MongoDB, Express.js, React.js, Node.js |
+| Database Management | SQL, PostgreSQL and database optimisation |
+| Software Development | OOP, design patterns and clean architecture |
+| Data Structures & Algorithms | Problem-solving and programming fundamentals |
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-### 💡 Code. Learn. Build. Improve.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" />
 
-### ⭐ Keep Learning | Keep Building | Keep Growing 🚀
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+## Beyond Coding
+
+Outside development, I enjoy painting, cooking and exploring creative ideas.
+
+I also value collaborative learning and opportunities to work with people who bring different perspectives and approaches to problem-solving.
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+Open to learning opportunities, technical discussions and collaborative projects.
+
+<a href="https://linkedin.com/in/simran-gupta-7931b9384">LinkedIn</a> ·
+<a href="mailto:simrangupta0486@gmail.com">Email</a> ·
+<a href="https://github.com/simran09-git">GitHub</a>
+
+<br/>
+
+**Learning consistently. Building thoughtfully. Improving every day.**
 
 </div>
