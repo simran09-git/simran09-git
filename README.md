@@ -4,7 +4,7 @@
 
 ### Java Developer | Backend Development Enthusiast
 
-*Turning ideas into practical applications.*
+Building meaningful applications through code, creativity and continuous learning.
 
 <br/>
 
@@ -24,30 +24,31 @@
 
 ## About Me
 
-I'm a BSc IT student with an interest in **Java development, backend engineering, and database-driven applications**.
+I'm a BSc IT student passionate about software development, Java programming and backend engineering.
 
-I enjoy developing projects that solve practical problems and continuously improving my technical skills.
+I enjoy creating practical applications, working with databases and exploring technologies that help solve real-world problems.
 
-- Currently exploring **Spring Boot & MERN Stack**
-- Interested in backend development and software engineering
-- SIH 2026 — Team Member
-- Semester V SGPA — **9.27**
+- 🎓 BSc in Information Technology
+- 💻 Interested in Java and Backend Development
+- 🌱 Currently learning Spring Boot and MERN Stack
+- 🏆 Team Member – Smart India Hackathon 2026
+- 📈 Semester V SGPA: 9.27
 
 ---
 
-## Technologies
+## Tech Stack
 
 <div align="center">
 
-**LANGUAGES**
+**PROGRAMMING LANGUAGES**
 
 <img src="https://skillicons.dev/icons?i=java,cpp,python" />
 
 <br/><br/>
 
-**WEB & BACKEND**
+**WEB DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,express,spring" />
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" />
 
 <br/><br/>
 
@@ -57,48 +58,72 @@ I enjoy developing projects that solve practical problems and continuously impro
 
 <br/><br/>
 
-**TOOLS**
+**TOOLS & PLATFORMS**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,aws" />
+
+<br/><br/>
+
+**CURRENTLY EXPLORING**
+
+<img src="https://skillicons.dev/icons?i=spring,react,javascript" />
 
 </div>
 
 ---
 
-## Selected Projects
+## Featured Projects
+
+<div align="center">
+
+### Projects I've Built
+
+*Exploring different areas of software development through practical projects.*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### SamadhanPoint
-**Smart Civic Grievance Platform**
 
-A platform for submitting, managing and tracking civic complaints through departmental workflows.
+**Smart Civic Grievance Management System**
+
+A platform that helps citizens register complaints and track their resolution through departmental workflows.
+
+**Tech Stack**
 
 `Java` `Spring Boot` `PostgreSQL`
 
-[Repository ↗](https://github.com/simran09-git/SamadhanPoint)
+<a href="https://github.com/simran09-git/SamadhanPoint">View Repository ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### ScamShieldWeb
+
 **Scam Detection & Risk Analysis**
 
-A web application for analysing URLs, emails, job offers and companies with explainable risk assessments.
+A web application that analyses URLs, emails, job offers and companies to identify potential scam risks.
+
+**Tech Stack**
 
 `Java` `JSP` `Servlets` `MySQL`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### JavaChat
+
 **Real-Time Desktop Chat Application**
 
-A client-server messaging application with secure communication, private chats and online presence.
+A desktop messaging application featuring private chats, secure communication, chat history and online presence.
+
+**Tech Stack**
 
 `Java` `JavaFX` `TCP` `SSL/TLS` `MySQL`
 
@@ -106,31 +131,41 @@ A client-server messaging application with secure communication, private chats a
 <td width="50%" valign="top">
 
 ### Hospital Management System
-**Hospital Operations Platform**
 
-A role-based application for patient records, doctors, appointments, prescriptions and billing.
+**Hospital Management Platform**
 
-`Node.js` `Express` `MongoDB`
+An application for managing hospital operations, patient records, doctors, appointments and prescriptions.
+
+**Tech Stack**
+
+`Node.js` `Express.js` `MongoDB`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### CourseHub
+
 **Online Course Management Platform**
 
-A web application for managing online courses and learning-related activities.
+A web application designed to manage online courses and learning-related activities.
 
-`Node.js` `Express` `MySQL` `AWS`
+**Tech Stack**
+
+`HTML` `CSS` `Node.js` `Express` `MySQL` `AWS`
 
 </td>
 <td width="50%" valign="top">
 
 ### Java Virtual OS
+
 **Desktop Operating System Simulation**
 
-A graphical Java project exploring operating-system concepts.
+A graphical Java application exploring operating-system concepts through a desktop interface.
+
+**Tech Stack**
 
 `Java` `Swing` `AWT`
 
@@ -138,28 +173,58 @@ A graphical Java project exploring operating-system concepts.
 </tr>
 </table>
 
-**More projects:** Employee Management System · Banking Management System · University Result Management System
+<details>
+<summary><b>Explore More Projects</b></summary>
+
+<br/>
+
+| Project | Focus |
+|:--|:--|
+| Employee Management System | Employee records and management |
+| Banking Management System | Banking operations and account management |
+| University Result Management System | Student results and academic records |
+
+</details>
 
 ---
 
-## GitHub Activity
+## Education & Activities
 
-<div align="center">
+| | |
+|:--|:--|
+| **Education** | Bachelor of Science in Information Technology |
+| **Academic Performance** | 9.27 SGPA – Semester V |
+| **Hackathon** | Team Member – SIH 2026 |
+| **Current Focus** | Java, Spring Boot & Backend Development |
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=simran09-git&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+---
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simran09-git&layout=compact&theme=github_dark&hide_border=true" />
+## Beyond Coding
 
-</div>
+When I'm not coding, I enjoy painting, cooking and exploring new things.
 
 ---
 
 <div align="center">
 
-### LET'S CONNECT
+## Let's Connect
 
-**Always learning. Always building.**
+**Open to learning, collaboration and new opportunities.**
 
-[GitHub](https://github.com/simran09-git) · [LinkedIn](https://linkedin.com/in/simran-gupta-7931b9384)
+<br/>
+
+<a href="https://github.com/simran09-git">
+  <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/simran-gupta-7931b9384">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="mailto:simrangupta0486@gmail.com">Email</a>
+
+<br/><br/>
+
+*Building today. Learning every day.*
 
 </div>
