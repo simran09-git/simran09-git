@@ -4,18 +4,18 @@
 
 ### BSc IT Student | Aspiring Software Developer
 
-Java Development • Backend Engineering • Full-Stack Development
+Java Development • Backend Engineering • Software Development
 
 <p>
-  <a href="https://github.com/simran09-git">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/simran-gupta-7931b9384">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:simrangupta0486@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="https://github.com/simran09-git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/simran-gupta-7931b9384">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:simrangupta0486@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
 </div>
@@ -24,14 +24,14 @@ Java Development • Backend Engineering • Full-Stack Development
 
 ## 👩‍💻 About Me
 
-I'm Simran Gupta, a BSc Information Technology student interested in software development, particularly Java and backend engineering.
+Hi, I'm Simran Gupta, a BSc Information Technology student interested in software development, particularly Java programming and backend engineering.
 
 - 🎓 BSc Information Technology Student
 - 📊 **9.27 SGPA – Semester V**
 - 🏆 **SIH 2026 – Team Member**
 - ☕ Interested in Java and Backend Development
 - 🌱 Currently learning Spring Boot and MERN Stack
-- 💡 Enjoy building practical projects and exploring new technologies
+- 💡 Enjoy developing practical applications and exploring new technologies
 
 ---
 
@@ -44,14 +44,12 @@ I'm Simran Gupta, a BSc Information Technology student interested in software de
 <td align="center" width="50%">
 <h2>9.27</h2>
 <b>SGPA</b>
-<br/>
-Semester V
+<br/>Semester V
 </td>
 <td align="center" width="50%">
 <h2>SIH 2026</h2>
 <b>Team Member</b>
-<br/>
-Smart India Hackathon
+<br/>Smart India Hackathon
 </td>
 </tr>
 </table>
@@ -65,31 +63,31 @@ Smart India Hackathon
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,cpp,python" />
+<img src="https://skillicons.dev/icons?i=java,cpp,python,c"/>
 </p>
 
 ### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
 </p>
 
-### 🌐 Frontend Development
+### 🌐 Web Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://skillicons.dev/icons?i=html,css"/>
 </p>
 
 ### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
 </p>
 
 ### 🔧 Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws,postman"/>
 </p>
 
 ---
@@ -97,7 +95,7 @@ Smart India Hackathon
 ## 📚 Currently Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=spring,js,react,nodejs,express,mongodb"/>
 </p>
 
 `Spring Boot` · `JavaScript Fundamentals` · `MERN Stack` · `REST APIs` · `Database Design`
@@ -107,98 +105,69 @@ Smart India Hackathon
 ## 🚀 Featured Projects
 
 ### 01. SamadhanPoint
-
 **Smart Civic Grievance Management System**
 
-A civic technology project focused on managing public complaints and improving communication between citizens and municipal authorities.
-
-**Technologies**
+A civic grievance management platform designed to improve complaint registration, tracking and communication between citizens and municipal authorities.
 
 `Java` `Spring Boot` `PostgreSQL`
 
-**Key Modules**
-- Role-Based User Management
+- Role-Based Access Control
 - Department & Category Management
 - Ward Management
 - SLA Configuration
 - Complaint Management
 
-**Status:** Under Development
+---
+
+### 02. Hospital Management System
+**Hospital Administration Application**
+
+A software application developed to manage hospital-related operations and organise healthcare administration.
+
+`Java` · `Database Management`
 
 ---
 
-### 02. CourseHub
+### 03. CourseHub
+**Online Course Management Platform**
 
-**Online Learning Management Platform**
+A full-stack web application for organising courses and managing student learning activities.
 
-A full-stack web application designed to organise course management and student learning activities.
+`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MySQL` `AWS`
 
-**Technologies**
-
-`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MySQL` `AWS EC2`
-
-**Key Modules**
 - Student Dashboard
 - Admin Panel
 - Course Management
 - Database Integration
-- Backend API
+- Backend APIs
 
 ---
 
-### 03. MediPath AI
+### 04. Fraud Detection System
+**Fraud Detection Application**
 
-**AI-Assisted Hospital Navigation System**
+A project focused on identifying potentially fraudulent activities through a software-based detection approach.
 
-A healthcare technology project focused on helping patients and visitors navigate hospital environments through QR-based location identification.
-
-**Technologies**
-
-`React` `JavaScript` `Node.js` `AI Integration`
-
-**Key Areas**
-- QR-Based Navigation
-- Hospital Floor Maps
-- Department & Room Location
-- Multilingual Assistance
-- AI Assistant
-
-**Status:** Under Development
+[View Project](https://github.com/simran09-git?tab=repositories)
 
 ---
 
-### 04. FoodGuard
+### 05. Java Chat Application
+**Real-Time Chat Application**
 
-**AI-Based Packaged Food Intelligence Platform**
+A Java-based messaging application developed to explore communication between users and networking concepts.
 
-A project focused on helping users understand packaged food information through scanning and intelligent food analysis.
-
-**Technologies**
-
-`React` `JavaScript` `Node.js`
-
-**Key Areas**
-- Food Scanning
-- Nutritional Information
-- Expiry Information
-- Food Analysis
-- Multilingual Interface
-
-**Status:** Under Development
+`Java` `Networking`
 
 ---
 
-### 05. Java Virtual OS
-
+### 06. Java Virtual OS
 **Desktop-Based Virtual Operating System**
 
-A Java GUI application that simulates an operating-system-style desktop environment.
-
-**Technologies**
+A Java GUI application simulating an operating-system-style desktop environment.
 
 `Java` `Swing` `AWT` `OOP`
 
-**Key Features**
 - Virtual Desktop
 - Start Menu & Taskbar
 - Calculator
@@ -212,13 +181,13 @@ A Java GUI application that simulates an operating-system-style desktop environm
 
 | Project | Technology |
 |---|---|
-| Employee Management System | Java, AWT, OOP |
-| Banking Management System | C++, OOP |
-| University Result Management System | Java, OOP |
+| Employee Management System | Java |
+| Banking Management System | C++ |
+| University Result Management System | Java |
 
-<p align="left">
+<p>
 <a href="https://github.com/simran09-git?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
